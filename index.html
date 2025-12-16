@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sllck</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+
+    <!---------- Website Figma ---------->
+    <!-- https://www.figma.com/community/file/1352958873324594154 -->
+
+
+
+
+
+
+    <!---------- navbar ---------->
+    <nav class="navbar navbar-expand-lg bg-transparent w-100 position-relative m-0 p-0">
+        <div class="container-fluid navContainer bg-transparent z-2 px-4 py-3 py-md-0 py-lg-0 px-md-5 px-lg-5">
+            <a class="Bijli-Ka-Button navbar-brand d-md-none d-lg-none fs-3 fw-bold" href="javascript:void(0)">
+                Slick</a>
+            <button class="navbar-toggler d-md-none border-0 ms-1" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- collapsed on big screen -->
+            <div class="d-md-none d-lg-none bg-transparent w-100 z-2">
+                <div class="collapse navbar-collapse border-bottom border-1 m-0" id="navbarNavDropdown">
+                    <ul class="d-flex flex-column gap-3 ps-2 py-2 m-0 mt-4 mb-2">
+                        <li class="list-unstyled"><a href="javascript:void(0)" class="Bijli-Ka-Button btn p-0">Home</a>
+                        </li>
+                        <li class="list-unstyled"><a href="javascript:void(0)" class="Bijli-Ka-Button btn p-0">Shop</a>
+                        </li>
+                        <li class="list-unstyled"><a href="javascript:void(0)"
+                                class="Bijli-Ka-Button btn p-0">Collection</a>
+                        </li>
+                        <li class="list-unstyled"><a href="javascript:void(0)"
+                                class="Bijli-Ka-Button btn p-0">Customize</a>
+                        </li>
+                    </ul>
+                    <a class="Bijli-Ka-Button btn mb-3" href="javascript:void(0)"><i
+                            class="fa-solid fa-magnifying-glass"></i></a>
+                    <a class="Bijli-Ka-Button btn mb-3" href="javascript:void(0)"><i
+                            class="fa-solid fa-cart-shopping"></i></a>
+                </div>
+            </div>
+
+            <!-- collapsed on small screen -->
+            <div
+                class="d-none d-sm-none d-md-flex bg-transparent d-lg-flex justify-content-between w-100 px-4 py-3 z-2">
+                <a class="Bijli-Ka-Button navbar-brand fs-2 fw-bolder" href="javascript:void(0)">Slick</a>
+                <ul class="d-flex align-items-center gap-5 px-5 py-2 m-0">
+                    <li class="list-unstyled"><a href="javascript:void(0)" class="Bijli-Ka-Button btn p-0">Home</a>
+                    </li>
+                    <li class="list-unstyled"><a href="javascript:void(0)" class="Bijli-Ka-Button btn p-0">Shop</a></li>
+                    <li class="list-unstyled"><a href="javascript:void(0)"
+                            class="Bijli-Ka-Button btn p-0">Collection</a>
+                    </li>
+                    <li class="list-unstyled"><a href="javascript:void(0)" class="Bijli-Ka-Button btn p-0">Customize</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a class="Bijli-Ka-Button btn" href="javascript:void(0)"><i
+                            class="fa-solid fa-magnifying-glass"></i></a>
+                    <a class="Bijli-Ka-Button btn" href="javascript:void(0)"><i
+                            class="fa-solid fa-cart-shopping"></i></a>
+                    <a class="Bijli-Ka-Button btn" href="javascript:void(0)"><span
+                            class="navbar-toggler-icon"></span></a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+
+
+
+
+    <!---------- main ---------->
+    <main>
+
+        <!---------- hero Section ---------->
+        <div class="hero row w-100 m-0">
+            <div class="col-5 d-flex flex-column justify-content-center gap-4 px-5">
+                <h1 class="text-capitalize">Find your soul mate with us</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iusto, dolorem soluta excepturi quidem
+                    debitis illum vel.</p>
+                <button class="btn rounded-0 bg-black text-white text-capitalize fs-4 fw-bold me-auto px-5 py-3">Shop
+                    Now</button>
+            </div>
+
+            <div class="col-7">
+                <img src="assets/hero-shoe-image.avif" class="w-100">
+            </div>
+        </div>
+
+
+
+
+        <!---------- companies logo sliding Section ---------->
+        <div class="d-flex overflow-hidden bg-black py-5">
+            <div class="logoGroup d-flex">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfyQmclOusDOKfujaeQIG8r0ZqrmSin2NgRA&s"
+                    alt="ebay">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC8b7Qea_hsHziTwV3UTzSNEMVZgTfzzq9ow&s"
+                    alt="Amazon.com">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq9JR16ZJQpwOCLhdypKV7pguumydCyatZug&s"
+                    alt="AJIO">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfyQmclOusDOKfujaeQIG8r0ZqrmSin2NgRA&s"
+                    alt="ebay">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC8b7Qea_hsHziTwV3UTzSNEMVZgTfzzq9ow&s"
+                    alt="Amazon.com">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq9JR16ZJQpwOCLhdypKV7pguumydCyatZug&s"
+                    alt="AJIO">
+            </div>
+            <div class="logoGroup d-flex">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfyQmclOusDOKfujaeQIG8r0ZqrmSin2NgRA&s"
+                    alt="ebay">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC8b7Qea_hsHziTwV3UTzSNEMVZgTfzzq9ow&s"
+                    alt="Amazon.com">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq9JR16ZJQpwOCLhdypKV7pguumydCyatZug&s"
+                    alt="AJIO">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfyQmclOusDOKfujaeQIG8r0ZqrmSin2NgRA&s"
+                    alt="ebay">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC8b7Qea_hsHziTwV3UTzSNEMVZgTfzzq9ow&s"
+                    alt="Amazon.com">
+                <img style="height: 56px;"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq9JR16ZJQpwOCLhdypKV7pguumydCyatZug&s"
+                    alt="AJIO">
+            </div>
+        </div>
+
+
+
+
+        <!---------- popular Section ---------->
+        <div>
+            <div class="row m-0 my-5 py-5">
+
+                <div class="col-3 d-flex flex-column justify-content-center px-5">
+                    <h4 class="text-center fs-6 m-0 me-auto mb-1">——&nbsp; Our Trending shoes</h4>
+                    <h1 class="text-capitalize fs-1">Most Popular Products</h1>
+                    <p class="lh-sm">Lorem ipsum dolor, sit amet consectetur adipisicing elit..</p>
+                    <button
+                        class="btn rounded-0 bg-black text-white text-capitalize fs-4 fw-bold me-auto px-5 py-3">Explore</button>
+                </div>
+
+                <div class="col-3">
+                    <div class=" popular-shoe-card border border-1 border-secondary border-opacity-75 rounded-3 h-100 p-4 me-4">
+                        <img src="">
+                        <h5>Slick sneaker shoe</h5>
+                        <div class="d-flex justify-content-between">
+                            <span class="d-flex align-items-center gap-2">$299.30</span>
+                            <a href="javascript:void(0)" class="btn bg-black text-white rounded-5"
+                                style="width: 28px; height: 28px;"><i class="fa-solid fa-arrow-up-long"
+                                    style="font-size: x-small; transform: translate(-5px , -6px) rotate(45deg);"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-3">
+                    <div class="popular-shoe-card border border-1 border-secondary border-opacity-75 rounded-3 h-100 p-4 me-4">
+                        <img src="">
+                        <h5>Slick sneaker shoe</h5>
+                        <div class="d-flex justify-content-between">
+                            <span class="d-flex align-items-center gap-2">$299.30</span>
+                            <a href="javascript:void(0)" class="btn bg-black text-white rounded-5"
+                                style="width: 28px; height: 28px;"><i class="fa-solid fa-arrow-up-long"
+                                    style="font-size: x-small; transform: translate(-5px , -6px) rotate(45deg);"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-3">
+                    <div class="popular-shoe-card border border-1 border-secondary border-opacity-75 rounded-3 h-100 p-4 me-4">
+                        <img src="">
+                        <h5>Slick sneaker shoe</h5>
+                        <div class="d-flex justify-content-between">
+                            <span class="d-flex align-items-center gap-2">$299.30</span>
+                            <a href="javascript:void(0)" class="btn bg-black text-white rounded-5"
+                                style="width: 28px; height: 28px;"><i class="fa-solid fa-arrow-up-long"
+                                    style="font-size: x-small; transform: translate(-5px , -6px) rotate(45deg);"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <!---------- ready Section ---------->
+
+        <div class="ready-Section row w-100 m-0 p-5">
+            <div class="rounded-4">
+                <div class="col-7 row position-relative">
+                    <img class="col-8 p-0" style="position: absolute; bottom: 0; transform: translateY(70%);"
+                        src="./assets/ready-legs.avif">
+                </div>
+
+                <div class="col-5 d-flex text-white ms-auto p-5 ps-0">
+                    <div class="d-flex flex-column me-5 p-5 ps-0">
+                        <h1 class="text-capitalize">Are you ready to lead the way</h1>
+                        <p>Lorem ipsum dolor, sit amet consectetur elit &nbsp;adipisicing. Cum bukake amet ipsum dolor.
+                        </p>
+                        <button
+                            class="btn rounded-0 bg-white text-capitalize fs-4 fw-bold mt-3 me-auto px-5 py-2">Explore</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+        <!---------- best Section ------------>
+
+        <div class="pb-5">
+            <h1 class="text-center">—&nbsp; Best Selling &nbsp;—</h1>
+            <div class="d-flex gap-5 justify-content-center my-4">
+                <button class="btn rounded-0 bg-black fs-5 text-white px-4 py-2">Man</button>
+                <button class="btn rounded-0 border border-1 border-black fs-5 px-4 py-2">Woman</button>
+                <button class="btn rounded-0 border border-1 border-black fs-5 px-4 py-2">Boy</button>
+                <button class="btn rounded-0 border border-1 border-black fs-5 px-4 py-2">Child</button>
+            </div>
+            <!-- cards Section -->
+            <div class="row m-0 pt-2 px-4">
+                <div class="col-4 p-2">
+                    <!-- card -->
+                    <div class="border border-1 border-secondary rounded-3 p-4">
+                        <img src="">
+                        <h5>Slick sneaker shoe</h5>
+                        <div class="d-flex justify-content-between">
+                            <span class="d-flex align-items-center gap-2">$299.30 <span style="font-size: x-small;"
+                                    class="text-decoration-line-through">$599.90</span></span>
+                            <a href="javascript:void(0)" class="btn bg-black text-white rounded-5"
+                                style="width: 28px; height: 28px;"><i class="fa-solid fa-arrow-up-long"
+                                    style="font-size: x-small; transform: translate(-5px , -6px) rotate(45deg);"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 p-2">
+                    <!-- card -->
+                    <div class="border border-1 border-secondary rounded-3 p-4">
+                        <img src="">
+                        <h5>Slick sneaker shoe</h5>
+                        <div class="d-flex justify-content-between">
+                            <span class="d-flex align-items-center gap-2">$299.30 <span style="font-size: x-small;"
+                                    class="text-decoration-line-through">$599.90</span></span>
+                            <a href="javascript:void(0)" class="btn bg-black text-white rounded-5"
+                                style="width: 28px; height: 28px;"><i class="fa-solid fa-arrow-up-long"
+                                    style="font-size: x-small; transform: translate(-5px , -6px) rotate(45deg);"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 p-2">
+                    <!-- card -->
+                    <div class="border border-1 border-secondary rounded-3 p-4">
+                        <img src="">
+                        <h5>Slick sneaker shoe</h5>
+                        <div class="d-flex justify-content-between">
+                            <span class="d-flex align-items-center gap-2">$299.30 <span style="font-size: x-small;"
+                                    class="text-decoration-line-through">$599.90</span></span>
+                            <a href="javascript:void(0)" class="btn bg-black text-white rounded-5"
+                                style="width: 28px; height: 28px;"><i class="fa-solid fa-arrow-up-long"
+                                    style="font-size: x-small; transform: translate(-5px , -6px) rotate(45deg);"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 p-2">
+                    <!-- card -->
+                    <div class="border border-1 border-secondary rounded-3 p-4">
+                        <img src="">
+                        <h5>Slick sneaker shoe</h5>
+                        <div class="d-flex justify-content-between">
+                            <span class="d-flex align-items-center gap-2">$299.30 <span style="font-size: x-small;"
+                                    class="text-decoration-line-through">$599.90</span></span>
+                            <a href="javascript:void(0)" class="btn bg-black text-white rounded-5"
+                                style="width: 28px; height: 28px;"><i class="fa-solid fa-arrow-up-long"
+                                    style="font-size: x-small; transform: translate(-5px , -6px) rotate(45deg);"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 p-2">
+                    <!-- card -->
+                    <div class="border border-1 border-secondary rounded-3 p-4">
+                        <img src="">
+                        <h5>Slick sneaker shoe</h5>
+                        <div class="d-flex justify-content-between">
+                            <span class="d-flex align-items-center gap-2">$299.30 <span style="font-size: x-small;"
+                                    class="text-decoration-line-through">$599.90</span></span>
+                            <a href="javascript:void(0)" class="btn bg-black text-white rounded-5"
+                                style="width: 28px; height: 28px;"><i class="fa-solid fa-arrow-up-long"
+                                    style="font-size: x-small; transform: translate(-5px , -6px) rotate(45deg);"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 p-2">
+                    <!-- card -->
+                    <div class="border border-1 border-secondary rounded-3 p-4">
+                        <img src="">
+                        <h5>Slick sneaker shoe</h5>
+                        <div class="d-flex justify-content-between">
+                            <span class="d-flex align-items-center gap-2">$299.30 <span style="font-size: x-small;"
+                                    class="text-decoration-line-through">$599.90</span></span>
+                            <a href="javascript:void(0)" class="btn bg-black text-white rounded-5"
+                                style="width: 28px; height: 28px;"><i class="fa-solid fa-arrow-up-long"
+                                    style="font-size: x-small; transform: translate(-5px , -6px) rotate(45deg);"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+        <!---------- review Section ---------->
+
+        <div class="mb-5">
+            <h1 class="text-center">—&nbsp; Customer Review &nbsp;—</h1>
+            <div class="py-5 px-5">
+                <div class="w-100 d-flex justify-content-between gap-5 gap-md-4 gap-lg-4 px-5">
+                    <div style="width: 48%;"
+                        class="row border border-1 border-secondary border-opacity-50 rounded-4 d-flex flex-row align-items-center overflow-hidde p-5">
+                        <div class="col-3">
+                            <img style="width: 100%; transform: scale(1.3);" class="rounded-3"
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTheGBYMp1LpqF4j654bYwUPGOPVZpPmkOOohEh_IqP6332oPcynyqsafd3t1H7sbpDwEhuBQ&s">
+                        </div>
+                        <div class="col-9 ps-5">
+                            <h3 class="fs-3">Sonia W</h3>
+                            <p class="fs-6 lh-sm mt-4">The future of work is here and SaaS models will be
+                                transformed completely. Let's embark on this journey together.</p>
+                        </div>
+                    </div>
+
+                    <div style="width: 48%;"
+                        class="row border border-1 border-secondary border-opacity-50 rounded-4 d-flex flex-row align-items-center overflow-hidde p-5">
+                        <div class="col-3">
+                            <img style="width: 100%; transform: scale(1.3);" class="rounded-3"
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTheGBYMp1LpqF4j654bYwUPGOPVZpPmkOOohEh_IqP6332oPcynyqsafd3t1H7sbpDwEhuBQ&s">
+                        </div>
+                        <div class="col-9 ps-5">
+                            <h3 class="fs-3">Violet Summer</h3>
+                            <p class="fs-6 lh-sm mt-4">The future of work is here and SaaS models will be
+                                transformed completely. Let's embark on this journey together.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </main>
+
+
+
+
+
+    <!---------- footer Section ---------->
+    <footer>
+        <div class="bg-black d-flex flex-column py-5">
+            <div class="row d-flex flex-wrap text-white m-0 ps-5">
+                <!-- Contacts -->
+                <div class="col-md-4 col-lg-4 d-flex flex-column gap-4 px-5">
+                    <h3 class="fs-1 fw-bold">Slick</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis facere in illo iure illum
+                        labore porro voluptate quisquam.</p>
+                    <div class="d-flex gap-4">
+                        <a href="javascript:void(0)" class="btn bg-white rounded-5 px-2"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="javascript:void(0)" class="btn bg-white rounded-5 px-2"><i
+                                class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- sign up / subscribe -->
+                <div class="col-md-4 col-lg-4 d-flex flex-column">
+                    <h3 class="fs-4 fw-normal text-white">Subscribe for news latter</h3>
+                    <div class="d-flex bg-white rounded-3 overflow-hidden ps-4 py-2 me-auto">
+                        <input type="email" placeholder="Enter Email..."
+                            class="border-0 border-2 border-bottom border-white border-opacity-50 fs-5 text-white py-">
+                        <button
+                            class="Bijli-Ka-Button btn bg-white border-0 border-start border-1 border-black opacity-75 rounded-0 text-uppercase fs-5 px-3 py-0">
+                            Subscribe
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Find Us -->
+                <div class="col-4 col-lg-4 d-flex flex-column gap-2 px-5">
+                    <h3 class="custom-heading-3 text-white">Quick Links</h3>
+                    <a href="javascript:void(0)" class="Bijli-Ka-Button btn text-white me-auto p-0">Home</a>
+                    <a href="javascript:void(0)" class="Bijli-Ka-Button btn text-white me-auto p-0">Shop</a>
+                    <a href="javascript:void(0)" class="Bijli-Ka-Button btn text-white me-auto p-0">Category</a>
+                    <a href="javascript:void(0)" class="Bijli-Ka-Button btn text-white me-auto p-0">Contact</a>
+                    <a href="javascript:void(0)" class="Bijli-Ka-Button btn text-white me-auto p-0">Privacy</a>
+                </div>
+            </div>
+
+            <span class="mx-auto mt-md-5 mt-lg-5 pe-md-5 pe-lg-5">
+                <a href="javascript:void(0)" class="Bijli-Ka-Button btn text-white mx-auto p-0">saadsalman708@gmail.com
+                    &copy; right reserve</a>
+            </span>
+        </div>
+    </footer>
+
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+    integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+    crossorigin="anonymous"></script>
+
+<script src="./app.js"></script>
+
+</html>

@@ -1,0 +1,57 @@
+nav::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    content: "";
+    width: 57.4%;
+    height: 100%;
+    z-index: 1;
+    background: linear-gradient(90deg, #E4E4E4 0%, #FAFAFA) 100%;
+}
+
+
+.hero h1 {
+    font-size: 6rem;
+}
+
+
+/* companies logo sliding Section */
+
+@keyframes slidingLeft {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.logoGroup {
+    padding-right: 10rem;
+    gap: 10rem;
+    animation: slidingLeft 30s linear infinite;
+}
+
+
+
+/* popular shoe card */
+
+.popular-shoe-card {
+    background-color: #F9F9F9;
+}
+
+
+
+
+/* ready Section */
+
+.ready-Section>div:first-child {
+    height: 80dvh;
+    background-color: #FD8B92;
+    margin: 6rem 0;
+}
+
+.ready-Section button {
+    color: #FD8B92;
+}
