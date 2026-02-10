@@ -55,3 +55,11 @@ nav::after {
 .ready-Section button {
     color: #FD8B92;
 }
+
+
+
+
+
+.swal-responsive-img {
+    height: 75vh;
+}
